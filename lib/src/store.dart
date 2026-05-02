@@ -1,15 +1,15 @@
 import 'package:isar/isar.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'collections/block_server.dart';
+import 'collections/rubix_server.dart';
 
 /// Manages the single Isar instance for the app.
 ///
 /// Call [open] once at startup (e.g. in main() before runApp).
 /// All repositories obtain the instance via [isar].
-class BlockOsStore {
-  BlockOsStore._();
-  static final BlockOsStore instance = BlockOsStore._();
+class RubixStore {
+  RubixStore._();
+  static final RubixStore instance = RubixStore._();
 
   Isar? _isar;
 
@@ -17,7 +17,7 @@ class BlockOsStore {
     if (_isar != null && _isar!.isOpen) return _isar!;
     final dir = directory ?? (await getApplicationDocumentsDirectory()).path;
     _isar = await Isar.open(
-      [BlockServerSchema],
+      [RubixServerSchema],
       directory: dir,
       name: 'block_os',
     );
@@ -25,7 +25,7 @@ class BlockOsStore {
   }
 
   Isar get isar {
-    assert(_isar != null && _isar!.isOpen, 'BlockOsStore: call open() before accessing isar');
+    assert(_isar != null && _isar!.isOpen, 'RubixStore: call open() before accessing isar');
     return _isar!;
   }
 

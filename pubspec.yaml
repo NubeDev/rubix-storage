@@ -1,5 +1,5 @@
-name: block_os_storage
-description: Local storage for Block OS — Isar object store + OS keychain secrets.
+name: rubix_storage
+description: Local storage for Rubix — Isar object store + OS keychain secrets.
 version: 0.1.0
 publish_to: none
 

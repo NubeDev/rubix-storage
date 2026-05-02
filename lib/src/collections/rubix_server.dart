@@ -1,11 +1,11 @@
 import 'package:isar/isar.dart';
 
-part 'block_server.g.dart';
+part 'rubix_server.g.dart';
 
-/// A Block OS server connection entry.
+/// A Rubix server connection entry.
 /// The auth token is NOT stored here — use [SecretStore.writeServerToken].
 @collection
-class BlockServer {
+class RubixServer {
   Id id = Isar.autoIncrement;
 
   /// Human-readable label, e.g. "Office Rack", "Site A".

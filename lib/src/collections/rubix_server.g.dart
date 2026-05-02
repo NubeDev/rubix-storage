@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
-part of 'block_server.dart';
+part of 'rubix_server.dart';
 
 // **************************************************************************
 // IsarCollectionGenerator
@@ -9,13 +9,13 @@ part of 'block_server.dart';
 // coverage:ignore-file
 // ignore_for_file: duplicate_ignore, non_constant_identifier_names, constant_identifier_names, invalid_use_of_protected_member, unnecessary_cast, prefer_const_constructors, lines_longer_than_80_chars, require_trailing_commas, inference_failure_on_function_invocation, unnecessary_parenthesis, unnecessary_raw_strings, unnecessary_null_checks, join_return_with_assignment, prefer_final_locals, avoid_js_rounded_ints, avoid_positional_boolean_parameters, always_specify_types
 
-extension GetBlockServerCollection on Isar {
-  IsarCollection<BlockServer> get blockServers => this.collection();
+extension GetRubixServerCollection on Isar {
+  IsarCollection<RubixServer> get rubixServers => this.collection();
 }
 
-const BlockServerSchema = CollectionSchema(
-  name: r'BlockServer',
-  id: -7744723160410651387,
+const RubixServerSchema = CollectionSchema(
+  name: r'RubixServer',
+  id: -8928157336978840348,
   properties: {
     r'baseUrl': PropertySchema(
       id: 0,
@@ -43,10 +43,10 @@ const BlockServerSchema = CollectionSchema(
       type: IsarType.string,
     )
   },
-  estimateSize: _blockServerEstimateSize,
-  serialize: _blockServerSerialize,
-  deserialize: _blockServerDeserialize,
-  deserializeProp: _blockServerDeserializeProp,
+  estimateSize: _rubixServerEstimateSize,
+  serialize: _rubixServerSerialize,
+  deserialize: _rubixServerDeserialize,
+  deserializeProp: _rubixServerDeserializeProp,
   idName: r'id',
   indexes: {
     r'baseUrl': IndexSchema(
@@ -65,14 +65,14 @@ const BlockServerSchema = CollectionSchema(
   },
   links: {},
   embeddedSchemas: {},
-  getId: _blockServerGetId,
-  getLinks: _blockServerGetLinks,
-  attach: _blockServerAttach,
+  getId: _rubixServerGetId,
+  getLinks: _rubixServerGetLinks,
+  attach: _rubixServerAttach,
   version: '3.1.0+1',
 );
 
-int _blockServerEstimateSize(
-  BlockServer object,
+int _rubixServerEstimateSize(
+  RubixServer object,
   List<int> offsets,
   Map<Type, List<int>> allOffsets,
 ) {
@@ -82,8 +82,8 @@ int _blockServerEstimateSize(
   return bytesCount;
 }
 
-void _blockServerSerialize(
-  BlockServer object,
+void _rubixServerSerialize(
+  RubixServer object,
   IsarWriter writer,
   List<int> offsets,
   Map<Type, List<int>> allOffsets,
@@ -95,13 +95,13 @@ void _blockServerSerialize(
   writer.writeString(offsets[4], object.name);
 }
 
-BlockServer _blockServerDeserialize(
+RubixServer _rubixServerDeserialize(
   Id id,
   IsarReader reader,
   List<int> offsets,
   Map<Type, List<int>> allOffsets,
 ) {
-  final object = BlockServer();
+  final object = RubixServer();
   object.baseUrl = reader.readString(offsets[0]);
   object.createdAt = reader.readDateTime(offsets[1]);
   object.id = id;
@@ -111,7 +111,7 @@ BlockServer _blockServerDeserialize(
   return object;
 }
 
-P _blockServerDeserializeProp<P>(
+P _rubixServerDeserializeProp<P>(
   IsarReader reader,
   int propertyId,
   int offset,
@@ -133,25 +133,25 @@ P _blockServerDeserializeProp<P>(
   }
 }
 
-Id _blockServerGetId(BlockServer object) {
+Id _rubixServerGetId(RubixServer object) {
   return object.id;
 }
 
-List<IsarLinkBase<dynamic>> _blockServerGetLinks(BlockServer object) {
+List<IsarLinkBase<dynamic>> _rubixServerGetLinks(RubixServer object) {
   return [];
 }
 
-void _blockServerAttach(
-    IsarCollection<dynamic> col, Id id, BlockServer object) {
+void _rubixServerAttach(
+    IsarCollection<dynamic> col, Id id, RubixServer object) {
   object.id = id;
 }
 
-extension BlockServerByIndex on IsarCollection<BlockServer> {
-  Future<BlockServer?> getByBaseUrl(String baseUrl) {
+extension RubixServerByIndex on IsarCollection<RubixServer> {
+  Future<RubixServer?> getByBaseUrl(String baseUrl) {
     return getByIndex(r'baseUrl', [baseUrl]);
   }
 
-  BlockServer? getByBaseUrlSync(String baseUrl) {
+  RubixServer? getByBaseUrlSync(String baseUrl) {
     return getByIndexSync(r'baseUrl', [baseUrl]);
   }
 
@@ -163,12 +163,12 @@ extension BlockServerByIndex on IsarCollection<BlockServer> {
     return deleteByIndexSync(r'baseUrl', [baseUrl]);
   }
 
-  Future<List<BlockServer?>> getAllByBaseUrl(List<String> baseUrlValues) {
+  Future<List<RubixServer?>> getAllByBaseUrl(List<String> baseUrlValues) {
     final values = baseUrlValues.map((e) => [e]).toList();
     return getAllByIndex(r'baseUrl', values);
   }
 
-  List<BlockServer?> getAllByBaseUrlSync(List<String> baseUrlValues) {
+  List<RubixServer?> getAllByBaseUrlSync(List<String> baseUrlValues) {
     final values = baseUrlValues.map((e) => [e]).toList();
     return getAllByIndexSync(r'baseUrl', values);
   }
@@ -183,36 +183,36 @@ extension BlockServerByIndex on IsarCollection<BlockServer> {
     return deleteAllByIndexSync(r'baseUrl', values);
   }
 
-  Future<Id> putByBaseUrl(BlockServer object) {
+  Future<Id> putByBaseUrl(RubixServer object) {
     return putByIndex(r'baseUrl', object);
   }
 
-  Id putByBaseUrlSync(BlockServer object, {bool saveLinks = true}) {
+  Id putByBaseUrlSync(RubixServer object, {bool saveLinks = true}) {
     return putByIndexSync(r'baseUrl', object, saveLinks: saveLinks);
   }
 
-  Future<List<Id>> putAllByBaseUrl(List<BlockServer> objects) {
+  Future<List<Id>> putAllByBaseUrl(List<RubixServer> objects) {
     return putAllByIndex(r'baseUrl', objects);
   }
 
-  List<Id> putAllByBaseUrlSync(List<BlockServer> objects,
+  List<Id> putAllByBaseUrlSync(List<RubixServer> objects,
       {bool saveLinks = true}) {
     return putAllByIndexSync(r'baseUrl', objects, saveLinks: saveLinks);
   }
 }
 
-extension BlockServerQueryWhereSort
-    on QueryBuilder<BlockServer, BlockServer, QWhere> {
-  QueryBuilder<BlockServer, BlockServer, QAfterWhere> anyId() {
+extension RubixServerQueryWhereSort
+    on QueryBuilder<RubixServer, RubixServer, QWhere> {
+  QueryBuilder<RubixServer, RubixServer, QAfterWhere> anyId() {
     return QueryBuilder.apply(this, (query) {
       return query.addWhereClause(const IdWhereClause.any());
     });
   }
 }
 
-extension BlockServerQueryWhere
-    on QueryBuilder<BlockServer, BlockServer, QWhereClause> {
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> idEqualTo(Id id) {
+extension RubixServerQueryWhere
+    on QueryBuilder<RubixServer, RubixServer, QWhereClause> {
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> idEqualTo(Id id) {
     return QueryBuilder.apply(this, (query) {
       return query.addWhereClause(IdWhereClause.between(
         lower: id,
@@ -221,7 +221,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> idNotEqualTo(
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> idNotEqualTo(
       Id id) {
     return QueryBuilder.apply(this, (query) {
       if (query.whereSort == Sort.asc) {
@@ -244,7 +244,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> idGreaterThan(Id id,
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> idGreaterThan(Id id,
       {bool include = false}) {
     return QueryBuilder.apply(this, (query) {
       return query.addWhereClause(
@@ -253,7 +253,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> idLessThan(Id id,
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> idLessThan(Id id,
       {bool include = false}) {
     return QueryBuilder.apply(this, (query) {
       return query.addWhereClause(
@@ -262,7 +262,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> idBetween(
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> idBetween(
     Id lowerId,
     Id upperId, {
     bool includeLower = true,
@@ -278,7 +278,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> baseUrlEqualTo(
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> baseUrlEqualTo(
       String baseUrl) {
     return QueryBuilder.apply(this, (query) {
       return query.addWhereClause(IndexWhereClause.equalTo(
@@ -288,7 +288,7 @@ extension BlockServerQueryWhere
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterWhereClause> baseUrlNotEqualTo(
+  QueryBuilder<RubixServer, RubixServer, QAfterWhereClause> baseUrlNotEqualTo(
       String baseUrl) {
     return QueryBuilder.apply(this, (query) {
       if (query.whereSort == Sort.asc) {
@@ -324,9 +324,9 @@ extension BlockServerQueryWhere
   }
 }
 
-extension BlockServerQueryFilter
-    on QueryBuilder<BlockServer, BlockServer, QFilterCondition> {
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlEqualTo(
+extension RubixServerQueryFilter
+    on QueryBuilder<RubixServer, RubixServer, QFilterCondition> {
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlEqualTo(
     String value, {
     bool caseSensitive = true,
   }) {
@@ -339,7 +339,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       baseUrlGreaterThan(
     String value, {
     bool include = false,
@@ -355,7 +355,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlLessThan(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlLessThan(
     String value, {
     bool include = false,
     bool caseSensitive = true,
@@ -370,7 +370,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlBetween(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlBetween(
     String lower,
     String upper, {
     bool includeLower = true,
@@ -389,7 +389,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       baseUrlStartsWith(
     String value, {
     bool caseSensitive = true,
@@ -403,7 +403,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlEndsWith(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlEndsWith(
     String value, {
     bool caseSensitive = true,
   }) {
@@ -416,7 +416,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlContains(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlContains(
       String value,
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
@@ -428,7 +428,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> baseUrlMatches(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> baseUrlMatches(
       String pattern,
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
@@ -440,7 +440,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       baseUrlIsEmpty() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
@@ -450,7 +450,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       baseUrlIsNotEmpty() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.greaterThan(
@@ -460,7 +460,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       createdAtEqualTo(DateTime value) {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
@@ -470,7 +470,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       createdAtGreaterThan(
     DateTime value, {
     bool include = false,
@@ -484,7 +484,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       createdAtLessThan(
     DateTime value, {
     bool include = false,
@@ -498,7 +498,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       createdAtBetween(
     DateTime lower,
     DateTime upper, {
@@ -516,7 +516,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> idEqualTo(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> idEqualTo(
       Id value) {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
@@ -526,7 +526,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> idGreaterThan(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> idGreaterThan(
     Id value, {
     bool include = false,
   }) {
@@ -539,7 +539,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> idLessThan(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> idLessThan(
     Id value, {
     bool include = false,
   }) {
@@ -552,7 +552,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> idBetween(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> idBetween(
     Id lower,
     Id upper, {
     bool includeLower = true,
@@ -569,7 +569,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       isDefaultEqualTo(bool value) {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
@@ -579,7 +579,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtIsNull() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(const FilterCondition.isNull(
@@ -588,7 +588,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtIsNotNull() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(const FilterCondition.isNotNull(
@@ -597,7 +597,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtEqualTo(DateTime? value) {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
@@ -607,7 +607,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtGreaterThan(
     DateTime? value, {
     bool include = false,
@@ -621,7 +621,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtLessThan(
     DateTime? value, {
     bool include = false,
@@ -635,7 +635,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       lastConnectedAtBetween(
     DateTime? lower,
     DateTime? upper, {
@@ -653,7 +653,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameEqualTo(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameEqualTo(
     String value, {
     bool caseSensitive = true,
   }) {
@@ -666,7 +666,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameGreaterThan(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameGreaterThan(
     String value, {
     bool include = false,
     bool caseSensitive = true,
@@ -681,7 +681,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameLessThan(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameLessThan(
     String value, {
     bool include = false,
     bool caseSensitive = true,
@@ -696,7 +696,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameBetween(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameBetween(
     String lower,
     String upper, {
     bool includeLower = true,
@@ -715,7 +715,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameStartsWith(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameStartsWith(
     String value, {
     bool caseSensitive = true,
   }) {
@@ -728,7 +728,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameEndsWith(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameEndsWith(
     String value, {
     bool caseSensitive = true,
   }) {
@@ -741,7 +741,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameContains(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameContains(
       String value,
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
@@ -753,7 +753,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameMatches(
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameMatches(
       String pattern,
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
@@ -765,7 +765,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition> nameIsEmpty() {
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition> nameIsEmpty() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.equalTo(
         property: r'name',
@@ -774,7 +774,7 @@ extension BlockServerQueryFilter
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterFilterCondition>
+  QueryBuilder<RubixServer, RubixServer, QAfterFilterCondition>
       nameIsNotEmpty() {
     return QueryBuilder.apply(this, (query) {
       return query.addFilterCondition(FilterCondition.greaterThan(
@@ -785,181 +785,181 @@ extension BlockServerQueryFilter
   }
 }
 
-extension BlockServerQueryObject
-    on QueryBuilder<BlockServer, BlockServer, QFilterCondition> {}
+extension RubixServerQueryObject
+    on QueryBuilder<RubixServer, RubixServer, QFilterCondition> {}
 
-extension BlockServerQueryLinks
-    on QueryBuilder<BlockServer, BlockServer, QFilterCondition> {}
+extension RubixServerQueryLinks
+    on QueryBuilder<RubixServer, RubixServer, QFilterCondition> {}
 
-extension BlockServerQuerySortBy
-    on QueryBuilder<BlockServer, BlockServer, QSortBy> {
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByBaseUrl() {
+extension RubixServerQuerySortBy
+    on QueryBuilder<RubixServer, RubixServer, QSortBy> {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByBaseUrl() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'baseUrl', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByBaseUrlDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByBaseUrlDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'baseUrl', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByCreatedAt() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByCreatedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'createdAt', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByCreatedAtDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByCreatedAtDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'createdAt', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByIsDefault() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByIsDefault() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'isDefault', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByIsDefaultDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByIsDefaultDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'isDefault', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByLastConnectedAt() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByLastConnectedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'lastConnectedAt', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy>
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy>
       sortByLastConnectedAtDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'lastConnectedAt', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByName() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByName() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'name', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> sortByNameDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> sortByNameDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'name', Sort.desc);
     });
   }
 }
 
-extension BlockServerQuerySortThenBy
-    on QueryBuilder<BlockServer, BlockServer, QSortThenBy> {
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByBaseUrl() {
+extension RubixServerQuerySortThenBy
+    on QueryBuilder<RubixServer, RubixServer, QSortThenBy> {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByBaseUrl() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'baseUrl', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByBaseUrlDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByBaseUrlDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'baseUrl', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByCreatedAt() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByCreatedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'createdAt', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByCreatedAtDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByCreatedAtDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'createdAt', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenById() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenById() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'id', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByIdDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByIdDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'id', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByIsDefault() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByIsDefault() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'isDefault', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByIsDefaultDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByIsDefaultDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'isDefault', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByLastConnectedAt() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByLastConnectedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'lastConnectedAt', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy>
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy>
       thenByLastConnectedAtDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'lastConnectedAt', Sort.desc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByName() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByName() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'name', Sort.asc);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QAfterSortBy> thenByNameDesc() {
+  QueryBuilder<RubixServer, RubixServer, QAfterSortBy> thenByNameDesc() {
     return QueryBuilder.apply(this, (query) {
       return query.addSortBy(r'name', Sort.desc);
     });
   }
 }
 
-extension BlockServerQueryWhereDistinct
-    on QueryBuilder<BlockServer, BlockServer, QDistinct> {
-  QueryBuilder<BlockServer, BlockServer, QDistinct> distinctByBaseUrl(
+extension RubixServerQueryWhereDistinct
+    on QueryBuilder<RubixServer, RubixServer, QDistinct> {
+  QueryBuilder<RubixServer, RubixServer, QDistinct> distinctByBaseUrl(
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'baseUrl', caseSensitive: caseSensitive);
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QDistinct> distinctByCreatedAt() {
+  QueryBuilder<RubixServer, RubixServer, QDistinct> distinctByCreatedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'createdAt');
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QDistinct> distinctByIsDefault() {
+  QueryBuilder<RubixServer, RubixServer, QDistinct> distinctByIsDefault() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'isDefault');
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QDistinct>
+  QueryBuilder<RubixServer, RubixServer, QDistinct>
       distinctByLastConnectedAt() {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'lastConnectedAt');
     });
   }
 
-  QueryBuilder<BlockServer, BlockServer, QDistinct> distinctByName(
+  QueryBuilder<RubixServer, RubixServer, QDistinct> distinctByName(
       {bool caseSensitive = true}) {
     return QueryBuilder.apply(this, (query) {
       return query.addDistinctBy(r'name', caseSensitive: caseSensitive);
@@ -967,40 +967,40 @@ extension BlockServerQueryWhereDistinct
   }
 }
 
-extension BlockServerQueryProperty
-    on QueryBuilder<BlockServer, BlockServer, QQueryProperty> {
-  QueryBuilder<BlockServer, int, QQueryOperations> idProperty() {
+extension RubixServerQueryProperty
+    on QueryBuilder<RubixServer, RubixServer, QQueryProperty> {
+  QueryBuilder<RubixServer, int, QQueryOperations> idProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'id');
     });
   }
 
-  QueryBuilder<BlockServer, String, QQueryOperations> baseUrlProperty() {
+  QueryBuilder<RubixServer, String, QQueryOperations> baseUrlProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'baseUrl');
     });
   }
 
-  QueryBuilder<BlockServer, DateTime, QQueryOperations> createdAtProperty() {
+  QueryBuilder<RubixServer, DateTime, QQueryOperations> createdAtProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'createdAt');
     });
   }
 
-  QueryBuilder<BlockServer, bool, QQueryOperations> isDefaultProperty() {
+  QueryBuilder<RubixServer, bool, QQueryOperations> isDefaultProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'isDefault');
     });
   }
 
-  QueryBuilder<BlockServer, DateTime?, QQueryOperations>
+  QueryBuilder<RubixServer, DateTime?, QQueryOperations>
       lastConnectedAtProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'lastConnectedAt');
     });
   }
 
-  QueryBuilder<BlockServer, String, QQueryOperations> nameProperty() {
+  QueryBuilder<RubixServer, String, QQueryOperations> nameProperty() {
     return QueryBuilder.apply(this, (query) {
       return query.addPropertyName(r'name');
     });
